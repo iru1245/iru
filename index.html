@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christmas Card Gift</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div id="container">
+        <!-- Magical gradient overlay -->
+        <div class="gradient-overlay"></div>
+        
+        <!-- Snow container -->
+        <div id="snowContainer"></div>
+        
+        <!-- Floating lights container -->
+        <div id="lightsContainer"></div>
+
+        <!-- Welcome Screen -->
+        <div id="welcomeScreen" class="screen active">
+            <div class="gift-icon-wrapper">
+                <div class="gift-glow"></div>
+                <svg class="gift-icon" xmlns="http://www.w3.org/2000/svg" width="112" height="112" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 12 20 22 4 22 4 12"></polyline>
+                    <rect x="2" y="7" width="20" height="5"></rect>
+                    <line x1="12" y1="22" x2="12" y2="7"></line>
+                    <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"></path>
+                    <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"></path>
+                </svg>
+            </div>
+            <h1 class="main-title">Merry Christmas! 🎄</h1>
+            <div class="divider"></div>
+            <p class="subtitle">I have something special for you...</p>
+            <button id="openGiftBtn" class="open-btn">
+                <span>Open Your Gift ✨</span>
+                <div class="btn-overlay"></div>
+            </button>
+        </div>
+
+        <!-- Flip Cards Screen -->
+        <div id="cardsScreen" class="screen">
+            <div class="cards-header">
+                <h2 class="cards-title">Click each card to reveal your message 💫</h2>
+                <div class="divider-small"></div>
+            </div>
+            <div id="cardsContainer" class="cards-container">
+                <div class="card-wrapper" data-index="0">
+                    <div class="card">
+                        <div class="card-front">
+                            <div class="card-glass"></div>
+                            <span class="card-emoji">🎄</span>
+                        </div>
+                        <div class="card-back">
+                            <div class="card-glass"></div>
+                            <span class="card-text">You</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-wrapper" data-index="1">
+                    <div class="card">
+                        <div class="card-front">
+                            <div class="card-glass"></div>
+                            <span class="card-emoji">❄️</span>
+                        </div>
+                        <div class="card-back">
+                            <div class="card-glass"></div>
+                            <span class="card-text">Are</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-wrapper" data-index="2">
+                    <div class="card">
+                        <div class="card-front">
+                            <div class="card-glass"></div>
+                            <span class="card-emoji">⭐</span>
+                        </div>
+                        <div class="card-back">
+                            <div class="card-glass"></div>
+                            <span class="card-text">My</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-wrapper" data-index="3">
+                    <div class="card">
+                        <div class="card-front">
+                            <div class="card-glass"></div>
+                            <span class="card-emoji">🎁</span>
+                        </div>
+                        <div class="card-back">
+                            <div class="card-glass"></div>
+                            <span class="card-text">Best</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-wrapper" data-index="4">
+                    <div class="card">
+                        <div class="card-front">
+                            <div class="card-glass"></div>
+                            <span class="card-emoji">💝</span>
+                        </div>
+                        <div class="card-back">
+                            <div class="card-glass"></div>
+                            <span class="card-text">Gift</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Final Message Screen -->
+        <div id="messageScreen" class="screen">
+            <div class="message-box">
+                <div class="message-bg"></div>
+                <div class="star-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                    </svg>
+                </div>
+                <h2 class="message-title">You Are My Best Gift! 🎁</h2>
+                <div class="divider-message"></div>
+                <div class="message-content">
+                    <p>This Christmas, I want you to know how incredibly blessed I am to have you in my life.</p>
+                    <p>Your presence brings joy, warmth, and light to every moment we share. You are more than a friend – you are a precious gift that I treasure every single day.</p>
+                    <p class="highlight-text">Thank you for being YOU! ✨</p>
+                    <p class="italic-text">May this Christmas fill your heart with as much happiness as you've brought into mine.</p>
+                </div>
+                <div class="hearts-container">
+                    <svg class="heart-icon pulse-1" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                    </svg>
+                    <svg class="sparkle-icon" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 2v20M2 12h20M6 6l12 12M6 18L18 6"></path>
+                    </svg>
+                    <svg class="heart-icon pulse-2" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                    </svg>
+                </div>
+                <p class="final-wish">Wishing you a Merry Christmas and a wonderful New Year! 🎄✨</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
